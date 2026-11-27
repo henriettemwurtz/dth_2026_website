@@ -1,12 +1,12 @@
-# Scams, AI, and Security
+Scams, AI, and Security
 
-## What is the scam?
+**What is the scam?**
 
-## Who and what is involved?
+**Who and what is involved?**
 
-## What does AI change? 
+**What does AI change?**
 
-## How could we stop it, and what else would change?
+**How could we stop it, and what else would change?**
 
 
 ### References
