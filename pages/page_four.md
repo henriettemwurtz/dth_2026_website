@@ -1,4 +1,4 @@
-Scams, AI, and Security
+# Scams, AI, and Security
 
 **What is the scam?**
 
