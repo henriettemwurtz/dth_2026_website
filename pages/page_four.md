@@ -22,5 +22,5 @@ This type of scam could potentially be prevented by **introducing stricter requi
 - *<a href="https://finansdanmark.dk/nyheder/2024/april/investeringssvindlen-fortsaetter-med-uformindsket-styrke-pas-paa-de-falske-reklamer/">Finance Denmark, 2024</a>*- *<a href="https://finansdanmark.dk/nyheder/2026/september/investeringssvindlere-laenser-danskerne-for-89-millioner-kroner-paa-seks-maaneder/">Finance Denmark, 2026</a>*
 - *<a href="https://www.nordea.com/da/nyhed/investeringssvindel-i-ai-aeraen-saadan-gennemskuer-du-de-falske-tilbud">Nordea, 2026</a>*
 - *<a href="https://www.realit.ca/blog/ai-powered-scams-how-cybercriminals-are-making-attacks-more-convincing">Real IT, 2025</a>*
-- *<a href="https://www.it.miami.edu/about-umit/it-news/phishing/deepfakes/index.html">University of Miami</a>*
+- *<a href="https://www.it.miami.edu/about-umit/it-news/phishing/deepfakes/index.html">University of Miami, n.d.</a>*
 
